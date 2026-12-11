@@ -1,6 +1,7 @@
 # Sticky Notes App 🗒️
 
 Quick notes that actually stick — colorful sticky notes saved in your browser.
+**Try it live:** https://rohan-rusho.github.io/sticky-notes-app/
 
 ## Features
 
